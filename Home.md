@@ -6,6 +6,6 @@
 
 ### 2. Then, paste the URL in the [Git Downloader](https://gitdownloader-gopalsaraf.onrender.com/) website and click on the Download button.
 
-<a href="https://git-downloader.gopalsaraf.com" target="_blank"> <img  width="700px" src="https://github.com/GopalSaraf/Practicals/assets/83419951/812c34a0-812c-4ee7-9536-e927867b9d3b"></a>
+<a href="https://gitdownloader-gopalsaraf.onrender.com/" target="_blank"> <img  width="700px" src="https://github.com/GopalSaraf/Practicals/assets/83419951/812c34a0-812c-4ee7-9536-e927867b9d3b"></a>
 
 ### 3. That's it. You have successfully downloaded the folder.
